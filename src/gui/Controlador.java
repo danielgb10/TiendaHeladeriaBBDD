@@ -1,6 +1,11 @@
 package gui;
 
 public class Controlador {
-    public Modelo modelo;
-    public Vista vista;
+    private Modelo modelo;
+    private Vista vista;
+
+    public Controlador(Modelo modelo, Vista vista) {
+        this.modelo = modelo;
+        this.vista = vista;
+    }
 }

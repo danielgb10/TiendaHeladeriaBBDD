@@ -8,6 +8,7 @@ import java.awt.*;
 public class Vista extends JFrame {
     JPanel panel1;
     JTabbedPane tabbedPane1;
+    private final static String TITULO_FRAME="Aplicacion heladeria";
 
     //PANELES
     JPanel JPanelHelado;
@@ -65,6 +66,11 @@ public class Vista extends JFrame {
     JButton btnPedidoAnadir;
     JButton btnPedidoModificar;
     JButton btnEliminarPedido;
+
+    public Vista() {
+        super(TITULO_FRAME);
+        initFrame();
+    }
 
     public void initFrame() {
         this.setContentPane(panel1);
